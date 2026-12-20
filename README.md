@@ -174,6 +174,9 @@ Local-first software prioritizes **data ownership**, **offline functionality**, 
 - [Superhuman](https://superhuman.com) – Offline-first email client
 - [GitComet](https://github.com/Auto-Explore/GitComet) – Open-source (AGPL-3.0) local-first Git GUI in Rust for Linux, macOS, and Windows
 
+**Media & 3D**
+- [Robust Virtual Tour Builder](https://github.com/tobleron/robust-virtual-tour-builder) – Self-hosted tour builder that imports 360 panoramas, adds hotspots and floor plans, and exports a static HTML tour; projects stay on the machine running it
+
 **Personal & Finance**
 - [Actual](https://actualbudget.com) – Local-first budgeting
 - [Finbodhi (2025)](https://finbodhi.com) – Encrypted personal-finance app
